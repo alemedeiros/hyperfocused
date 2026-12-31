@@ -1,0 +1,138 @@
+schema_version = 1
+slug = "base"
+display_name = "Base Defaults"
+description = "Shared font, page, palette, contrast, and GFM alert defaults inherited by all built-in presets."
+
+[engine]
+default = "chrome"
+enforce = ""
+pdf_standard = "ua-1"
+
+[page]
+size = "A4"
+margin_top_mm = 18.0
+margin_right_mm = 18.0
+margin_bottom_mm = 18.0
+margin_left_mm = 18.0
+inner_gutter_mm = 0.0
+outer_gutter_mm = 0.0
+full_bleed_bg = false
+
+[typography]
+font_body = "Atkinson Hyperlegible Next"
+font_head = "Atkinson Hyperlegible Next"
+font_mono = "Atkinson Hyperlegible Mono"
+base_pt = 10.5
+lead = 1.45
+h1_pt = 20.0
+h2_pt = 14.5
+h3_pt = 11.5
+letter_em = 0.0
+word_em = 0.0
+paragraph_spacing_pt = 6.0
+align = "left"
+hyphens = false
+measure_ch_min = 50
+measure_ch_max = 75
+fig_max_h_mm = 95.0
+table_pt = 9.0
+
+[palette]
+bg = "#FFFFFF"
+ink = "#1E293B"
+head = "#0F172A"
+muted = "#475569"
+accent = "#1D4ED8"
+accent_dark = "#1E3A8A"
+link = "#1D4ED8"
+th_ink = "#FFFFFF"
+th_bg = "#0F172A"
+zebra = "#F8FAFC"
+code_ink = "#0F172A"
+code_bg = "#F1F5F9"
+pill_ink = "#FFFFFF"
+pill_bg = "#1D4ED8"
+border_accent = "#1D4ED8"
+
+[[contrast]]
+fg = "ink"
+bg = "bg"
+min_wcag = 7.0
+min_apca = 90.0
+label = "body ink on bg"
+
+[[contrast]]
+fg = "head"
+bg = "bg"
+min_wcag = 7.0
+min_apca = 90.0
+label = "heading on bg"
+
+[[contrast]]
+fg = "muted"
+bg = "bg"
+min_wcag = 4.5
+min_apca = 60.0
+label = "muted text on bg"
+
+[[contrast]]
+fg = "accent"
+bg = "bg"
+min_wcag = 4.5
+min_apca = 60.0
+label = "accent on bg"
+
+[[contrast]]
+fg = "accent_dark"
+bg = "bg"
+min_wcag = 4.5
+min_apca = 60.0
+label = "accent_dark on bg"
+
+[[contrast]]
+fg = "link"
+bg = "bg"
+min_wcag = 4.5
+min_apca = 60.0
+label = "link on bg"
+
+[[contrast]]
+fg = "th_ink"
+bg = "th_bg"
+min_wcag = 4.5
+min_apca = 60.0
+label = "table header ink on bg"
+
+[[contrast]]
+fg = "ink"
+bg = "zebra"
+min_wcag = 7.0
+min_apca = 90.0
+label = "body ink on zebra row"
+
+[[contrast]]
+fg = "code_ink"
+bg = "code_bg"
+min_wcag = 7.0
+min_apca = 90.0
+label = "code ink on code bg"
+
+[[contrast]]
+fg = "pill_ink"
+bg = "pill_bg"
+min_wcag = 4.5
+min_apca = 60.0
+label = "pill ink on pill bg"
+
+[[contrast]]
+fg = "border_accent"
+bg = "bg"
+min_wcag = 3.0
+min_apca = 30.0
+is_non_text = true
+label = "border accent on bg (non-text)"
+
+# Shared GFM alerts are loaded from presets/alerts.toml (single source of truth).
+
+[editorial]
+heading_no_skip = true

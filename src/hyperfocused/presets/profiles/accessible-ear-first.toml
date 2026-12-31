@@ -1,0 +1,66 @@
+schema_version = 1
+slug = "accessible-ear-first"
+display_name = "Accessible Ear-First"
+description = "PDF/UA-1 Typst-enforced screen-reader and low-vision edition."
+extends = "base"
+
+[engine]
+default = "typst"
+enforce = "typst"
+pdf_standard = "ua-1"
+
+[page]
+full_bleed_bg = true
+
+[typography]
+base_pt = 14.0
+compact_pt_override = 12.0
+large_print_pt = 18.0
+lead = 1.62
+measure_ch_min = 45
+measure_ch_max = 55
+
+[palette]
+bg = "#FFFEFA"
+ink = "#111827"
+head = "#111827"
+muted = "#374151"
+accent = "#004E7C"
+accent_dark = "#003B5E"
+link = "#004E7C"
+th_ink = "#FFFEFA"
+th_bg = "#111827"
+zebra = "#F3F4F6"
+code_ink = "#111827"
+code_bg = "#E5E7EB"
+pill_ink = "#FFFEFA"
+pill_bg = "#004E7C"
+border_accent = "#0072B2"
+
+[[contrast]]
+fg = "ink"
+bg = "bg"
+min_wcag = 17.0
+min_apca = 100.0
+label = "body ink on bg (ear-first)"
+
+[[callout]]
+kind = "AUDIO-TACTILE"
+label = "Audio-Tactile Visual Description"
+fg = "#004E7C"
+bg = "#F0F9FF"
+border = "#0072B2"
+title_match = "Audio-Tactile Visual Description"
+icon = "audio"
+block_role = "accessible-longdesc"
+safety_triangle = false
+sticky = false
+
+[editorial]
+heading_no_skip = true
+no_italics = true
+no_spatial_color_only = true
+atvd_required = true
+max_para_lines = 2
+words_min = 400
+words_max = 550

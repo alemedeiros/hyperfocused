@@ -1,0 +1,88 @@
+schema_version = 1
+slug = "workbench-howto"
+display_name = "Workbench How-To"
+description = "Duplex-guttered hands-on procedure manual with ANSI Z535.6 safety callouts."
+extends = "base"
+
+[engine]
+default = "chrome"
+
+[page]
+inner_gutter_mm = 22.0
+outer_gutter_mm = 13.0
+
+[typography]
+base_pt = 11.0
+lead = 1.50
+
+[palette]
+bg = "#FCFCFA"
+ink = "#18181B"
+head = "#09090B"
+muted = "#3F3F46"
+accent = "#9A3412"
+accent_dark = "#7C2D12"
+link = "#1E40AF"
+th_ink = "#FCFCFA"
+th_bg = "#18181B"
+zebra = "#F4F4F5"
+code_ink = "#09090B"
+code_bg = "#E4E4E7"
+pill_ink = "#FFFFFF"
+pill_bg = "#9A3412"
+border_accent = "#C2410C"
+
+[[callout]]
+kind = "DANGER"
+label = "DANGER"
+fg = "#18181B"
+bg = "#FEF2F2"
+border = "#111827"
+border_width_pt = 1.5
+badge_fg = "#FFFFFF"
+badge_bg = "#B91C1C"
+icon = "danger"
+safety_triangle = true
+sticky = true
+
+[[callout]]
+kind = "WARNING"
+label = "WARNING"
+fg = "#18181B"
+bg = "#FFF7ED"
+border = "#111827"
+border_width_pt = 1.5
+badge_fg = "#FFFFFF"
+badge_bg = "#C2410C"
+icon = "warning"
+safety_triangle = true
+sticky = true
+
+[[callout]]
+kind = "CAUTION"
+label = "CAUTION"
+fg = "#18181B"
+bg = "#FEFCE8"
+border = "#111827"
+border_width_pt = 1.5
+badge_fg = "#111827"
+badge_bg = "#FACC15"
+icon = "caution"
+safety_triangle = true
+sticky = true
+
+[[callout]]
+kind = "NOTICE"
+label = "NOTICE"
+fg = "#18181B"
+bg = "#EFF6FF"
+border = "#111827"
+border_width_pt = 1.5
+badge_fg = "#FFFFFF"
+badge_bg = "#1D4ED8"
+icon = "notice"
+safety_triangle = false
+sticky = false
+
+[editorial]
+safety_standard = "ansi-z535.6"

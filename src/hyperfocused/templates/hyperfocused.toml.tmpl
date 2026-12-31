@@ -1,0 +1,37 @@
+schema_version = 1
+
+[project]
+slug = "${slug}"
+title = "${title}"
+subtitle = ""
+author = ""
+lang = "en"
+baseline_date = "${baseline_date}"
+
+[paths]
+output_dir = "output"
+assets_dir = "assets"
+profiles_dir = "profiles"
+
+[[documents]]
+path = "docs/guide.md"
+slot_type = "guide"
+preset = "technical-guide"
+title = "${title}"
+
+[lint]
+extra_pii_patterns = []
+
+[render]
+default_engine = "chrome"
+page_size = "A4"
+density = "standard"
+medium = "screen"
+pdf_standard = "ua-1"
+
+[mermaid_map]
+
+[urls]
+
+[publish]
+${curiosities_block}

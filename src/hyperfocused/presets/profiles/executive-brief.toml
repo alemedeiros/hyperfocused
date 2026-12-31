@@ -1,0 +1,35 @@
+schema_version = 1
+slug = "executive-brief"
+display_name = "Executive Brief"
+description = "Concise decision-ready executive summary with KPI and matrix caps."
+extends = "base"
+
+[engine]
+default = "chrome"
+
+[typography]
+base_pt = 10.5
+lead = 1.45
+
+[palette]
+bg = "#FFFFFF"
+ink = "#111827"
+head = "#0F172A"
+muted = "#475569"
+accent = "#1E3A5F"
+accent_dark = "#0F2744"
+link = "#1D4ED8"
+th_ink = "#FFFFFF"
+th_bg = "#1E3A5F"
+zebra = "#F8FAFC"
+code_ink = "#0F172A"
+code_bg = "#F1F5F9"
+pill_ink = "#FFFFFF"
+pill_bg = "#1E3A5F"
+border_accent = "#1E3A5F"
+
+[editorial]
+words_max = 900
+max_kpis = 4
+max_matrix_dim = 4
+max_pages_advisory = 2

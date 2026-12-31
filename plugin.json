@@ -1,0 +1,17 @@
+{
+  "name": "hyperfocused",
+  "displayName": "Hyperfocused",
+  "version": "0.1.0",
+  "description": "Antigravity plugin for researching, verifying, illustrating, and publishing multi-audience technical guides, workbench how-tos, and curiosity briefs on any topic.",
+  "author": {
+    "name": "Alexandre Medeiros",
+    "url": "https://github.com/alemedeiros"
+  },
+  "repository": "https://github.com/alemedeiros/hyperfocused",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Initialize a hyperfocused.toml manifest and render a guide with one of the 8 audience presets",
+    "Render dual Chrome and Typst PDF/UA-1 editions from a manifest and run audit-pdf checks",
+    "Lint a project for PII, contrast, math, and links, then publish portable outputs to local targets"
+  ]
+}

@@ -1,0 +1,41 @@
+schema_version = 1
+slug = "kids"
+display_name = "Kids Edition"
+description = "Friendly large-type edition with short measure and hands-on safety checks."
+extends = "base"
+
+[engine]
+default = "chrome"
+
+[page]
+full_bleed_bg = true
+
+[typography]
+base_pt = 12.0
+lead = 1.56
+measure_ch_min = 45
+measure_ch_max = 50
+
+[palette]
+bg = "#FFFDF7"
+ink = "#1E293B"
+head = "#0F172A"
+muted = "#475569"
+accent = "#0369A1"
+accent_dark = "#BE123C"
+link = "#0369A1"
+th_ink = "#1E293B"
+th_bg = "#FEF08A"
+zebra = "#F0F9FF"
+code_ink = "#1E293B"
+code_bg = "#FEF9C3"
+pill_ink = "#FFFFFF"
+pill_bg = "#BE123C"
+border_accent = "#0369A1"
+
+[editorial]
+activity_heading = "Try It Yourself!"
+kids_hazard_check = true
+forbid = ["math"]
+words_min = 350
+words_max = 600

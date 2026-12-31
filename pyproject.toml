@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hyperfocused"
+version = "0.1.0"
+description = "Antigravity plugin for researching, verifying, illustrating, and publishing multi-audience technical guides, workbench how-tos, and curiosity briefs."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT AND OFL-1.1"
+dependencies = [
+    "markdown-it-py>=3.0,<5",
+    "pypdf>=5.0,<8",
+]
+
+[project.scripts]
+hyperfocused = "hyperfocused.cli:main"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.8",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hyperfocused"]
+artifacts = [
+    "src/hyperfocused/assets/fonts/*",
+    "src/hyperfocused/presets/**/*.toml",
+    "src/hyperfocused/templates/*",
+]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/hyperfocused/**",
+    "bin/hyperfocused",
+    "pyproject.toml",
+    "README.md",
+    "LICENSE",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

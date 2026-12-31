@@ -1,0 +1,33 @@
+schema_version = 1
+slug = "technical-guide"
+display_name = "Technical Guide"
+description = "High-contrast engineering reference and technical guide preset."
+extends = "base"
+
+[engine]
+default = "chrome"
+
+[typography]
+base_pt = 10.0
+base_print_pt = 10.5
+lead = 1.44
+
+[palette]
+bg = "#FFFFFF"
+ink = "#1E293B"
+head = "#0F172A"
+muted = "#475569"
+accent = "#9B1C1C"
+accent_dark = "#7F1D1D"
+link = "#9B1C1C"
+th_ink = "#FFFFFF"
+th_bg = "#0F172A"
+zebra = "#F8FAFC"
+code_ink = "#0F172A"
+code_bg = "#F1F5F9"
+pill_ink = "#FFFFFF"
+pill_bg = "#9B1C1C"
+border_accent = "#9B1C1C"
+
+[editorial]
+ban_audit_tokens = true

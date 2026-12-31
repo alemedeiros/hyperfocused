@@ -1,0 +1,63 @@
+schema_version = 1
+slug = "dyslexia-zine"
+display_name = "Dyslexia Zine"
+description = "Warm cream, generous spacing, Galliussi-compliant low-glare reading edition."
+extends = "base"
+
+[engine]
+default = "chrome"
+
+[page]
+full_bleed_bg = true
+
+[typography]
+base_pt = 12.0
+lead = 1.72
+paragraph_spacing_pt = 18.0
+letter_em = 0.05
+word_em = 0.20
+align = "left"
+hyphens = false
+measure_ch_min = 60
+measure_ch_max = 70
+
+[palette]
+bg = "#FAF6EE"
+ink = "#1A1D21"
+head = "#14212B"
+muted = "#4A4640"
+accent = "#A92F29"
+accent_dark = "#0F5B66"
+link = "#0F5B66"
+th_ink = "#FAF6EE"
+th_bg = "#0F5B66"
+zebra = "#F2ECE0"
+code_ink = "#1A1D21"
+code_bg = "#EDE5D6"
+pill_ink = "#FAF6EE"
+pill_bg = "#A92F29"
+border_accent = "#A06608"
+bold_anchor = "#942722"
+
+[[contrast]]
+fg = "code_ink"
+bg = "code_bg"
+min_wcag = 7.0
+min_apca = 85.0
+label = "code ink on code bg"
+
+[[contrast]]
+fg = "bold_anchor"
+bg = "code_bg"
+min_wcag = 4.5
+min_apca = 60.0
+label = "bold anchor on warm tint"
+
+[editorial]
+words_min = 400
+words_max = 650
+max_para_lines = 3
+max_para_words = 65
+max_table_cols_warn = 3
+bold_anchor_min_words = 12
+forbid = ["math"]

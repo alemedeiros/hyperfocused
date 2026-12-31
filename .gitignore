@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Build & runtime outputs
+build/
+dist/
+tmp/
+out/
+output/
+
+# Editor / OS / sessions
+.DS_Store
+*.swp
+*.swo
+*.code-workspace

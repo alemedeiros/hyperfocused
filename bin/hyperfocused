@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
+PLUGIN_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PYTHONPATH="${PLUGIN_ROOT}/src${PYTHONPATH:+:${PYTHONPATH}}"
+if [[ -x "${PLUGIN_ROOT}/.venv/bin/python" ]]; then
+  exec "${PLUGIN_ROOT}/.venv/bin/python" -B -m hyperfocused "$@"
+fi
+if command -v uv >/dev/null 2>&1 && [[ -w "${PLUGIN_ROOT}" && -f "${PLUGIN_ROOT}/uv.lock" ]]; then
+  if uv sync --project "${PLUGIN_ROOT}" --no-dev --frozen --offline --quiet >/dev/null 2>&1; then
+    exec "${PLUGIN_ROOT}/.venv/bin/python" -B -m hyperfocused "$@"
+  fi
+fi
+exec python3 -B -m hyperfocused "$@"
