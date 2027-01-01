@@ -185,21 +185,6 @@ def render_svg_to_png(
         )
         return ExitCode.FAIL, AuditReport(tool="illustrate-svg2png", ok=False, findings=findings)
 
-    rsvg_bin = shutil.which("rsvg-convert")
-    if rsvg_bin is None:
-        findings.append(
-            Finding(
-                rule_id="HF-ILLUS-MISSING-DEP",
-                severity=Severity.ERROR,
-                message="rsvg-convert binary not found on PATH",
-                path=str(in_svg),
-            )
-        )
-        return (
-            ExitCode.MISSING_DEP,
-            AuditReport(tool="illustrate-svg2png", ok=False, findings=findings),
-        )
-
     if os.path.lexists(out_png):
         out_st = os.lstat(out_png)
         if stat.S_ISLNK(out_st.st_mode):
@@ -222,6 +207,21 @@ def render_svg_to_png(
                 )
             )
             return ExitCode.FAIL, AuditReport(tool="illustrate-svg2png", ok=False, findings=findings)
+
+    rsvg_bin = shutil.which("rsvg-convert")
+    if rsvg_bin is None:
+        findings.append(
+            Finding(
+                rule_id="HF-ILLUS-MISSING-DEP",
+                severity=Severity.ERROR,
+                message="rsvg-convert binary not found on PATH",
+                path=str(in_svg),
+            )
+        )
+        return (
+            ExitCode.MISSING_DEP,
+            AuditReport(tool="illustrate-svg2png", ok=False, findings=findings),
+        )
 
     out_png.parent.mkdir(parents=True, exist_ok=True)
     resolved_out = out_png.resolve()
